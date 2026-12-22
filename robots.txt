@@ -1,0 +1,12 @@
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Yandex
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: *
+Allow: /
+
+Sitemap: https://persseal.com/sitemap.xml
