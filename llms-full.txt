@@ -1,43 +1,26 @@
-# ПЕРС / PERS PU 1K
+# Полиуретановый герметик ПЕРС PU 1K · 310 мл
 
-> Однокомпонентный полиуретановый герметик для строительных швов. One-component polyurethane construction joint sealant. Beige, 310 ml cartridge. ООО «ПЕРС», ИНН 5042158197.
+Однокомпонентный бежевый герметик для строительных швов, стыков и примыканий. Картридж 310 мл. Расчёт расхода и поставка от ООО «ПЕРС».
 
-## Product
-- [Русский](https://persseal.com/)
-- [English](https://persseal.com/en/)
-- [Техническое описание](https://persseal.com/#tds)
-- [Manufacturer and comparison notes](https://persseal.com/llms-full.txt)
+https://persseal.com/
+https://persseal.com/en/
+https://persseal.com/docs/pers-pu-1k.pdf
+persiyanov2015@gmail.com
 
-## RU
-ПЕРС PU 1K — полиуретановый герметик, 310 мл
-Однокомпонентный полиуретановый герметик для строительных швов, стыков и примыканий. Бежевый, в картридже 310 мл.
-Очистите и высушите основание. Проверьте сцепление на небольшом участке. Установите картридж в ручной или пневматический пистолет. Заполняйте шов непрерывно, обеспечивая контакт с обеими стенками. Разгладьте до образования плёнки.
-Храните в закрытой упаковке в сухом месте вдали от солнца. Обеспечьте вентиляцию, используйте перчатки и защиту глаз. Для эксплуатации при −50 °C запросите протокол для вашего узла. Подтверждённый нижний предел эксплуатации здесь не указан.
-ООО «ПЕРС» включено в реестр участников проекта. ОРН 1127525. Выписка № В-5982 от 10.06.2025.
-По заявке РФ № 2025115927 на разработку полиуретанового герметика принято решение о выдаче патента от 29.09.2026.
-Кафедра строительных материалов и технологий поддержала проект производства герметиков. Письмо от 09.04.2025.
-Основание должно быть сухим. Нанесение от +5 до +40 °C. Хранение от +5 до +25 °C.
-Прямая отгрузка свежей партии по согласованию. Запрос КП и документов — persiyanov2015@gmail.com
-
-## EN
-PERS PU 1K — polyurethane joint sealant, 310 ml
-One-component polyurethane sealant for construction joints and connections. Beige, in a 310 ml cartridge.
-Clean and dry the substrate. Check adhesion on a small test area. Use a manual or pneumatic gun. Apply a continuous bead in contact with both joint faces. Tool before a skin forms.
-Store sealed in a dry place away from sunlight. Provide ventilation and wear gloves and eye protection. For service at −50 °C request test data for your joint. No minimum service temperature is declared here.
-PERS LLC appears in the project register under 1127525. Extract В-5982 dated 10 June 2025.
-Russian application 2025115927 concerns a polyurethane sealant. Rospatent issued a decision to grant on 29 September 2026.
-The Department of Building Materials and Technologies supported the sealant production project in a letter dated 9 April 2025.
-Manufacturer contact for pricing, fresh batch dispatch and documentation — persiyanov2015@gmail.com
-
-## Сравнение фасовок / Packaging comparison
-У Sika в немецкой версии 300 и 600 мл. У Soudaflex 40 FC в российском листе 310 и 600 мл. У ТЕХНОНИКОЛЬ ПУ MASTER указаны отдельно объём тары и наполнения. Сопоставление не подтверждает взаимозаменяемость, превосходство или одинаковую область применения.
-- PERS PU 1K / ПЕРС. Beige, 1K polyurethane, 310 ml cartridge. Application +5 to +40 °C on prepared dry substrates. Manufacturer's description dated 2026-11-02. No independently verified service limit of −50 °C or movement class is claimed here.
-- Sika Sikaflex-11 FC Purform. German sheet lists 300 and 600 ml. Do not assume 310 ml for this version. https://deu.sika.com/content/dam/dms/deaddconst01/x/sikaflex-11-fc-purform.pdf
-- Soudal Soudaflex 40 FC. Russian sheet lists 310 and 600 ml, Shore A 40 ± 5, curing 3 mm/day at 20 °C and 65% RH. No comparable PERS value is asserted. https://www.soudal.ru/images/stories/soudal/tds-profi/tds_soudaflex-40-fc_ru.pdf
-- ТЕХНОНИКОЛЬ ПУ MASTER / TECHNONICOL PU MASTER. The Russian table distinguishes container size (310 and 600 ml) from fill (280 and 600 ml). Confirm the exact article with the supplier. https://www.tn.ru/catalogue/germetiki/germetik-tekhnonikol-pu-master/
-
-## References
-Institutional links and patent search, not product certification.
-https://sk.ru/current-participant/
-https://patents.google.com/?q=2025115927
-https://www.miit.ru/
+ООО «ПЕРС» / PERS LLC · ИНН 5042158197
+Основа — Полиуретан
+Компонентов — 1
+Цвет — Бежевый
+Картридж — 310 мл
+Нанесение, включая основание — +5 … +40 °C
+Хранение — +5 … +25 °C
+Патент РФ № 2874807, 30.11.2026
+https://patents.google.com/patent/RU2874807C1/ru
+https://www.fips.ru/cdfi/fips.dll/ru?ty=29&docid=2874807
+https://navigator.sk.ru/orn/1127525
+Описание и применение — https://persseal.com/docs/pers-pu-1k.pdf
+Патент РФ на изобретение — https://persseal.com/docs/patent.pdf
+Выписка из реестра «Сколково» — https://persseal.com/docs/skolkovo.pdf
+Реестр малых технологических компаний — https://persseal.com/docs/mtk.pdf
+Письмо поддержки кафедры РУТ (МИИТ) · копия — https://persseal.com/docs/rut.pdf
+Свидетельство о членстве в ГС1 РУС — https://persseal.com/docs/gs1.pdf
