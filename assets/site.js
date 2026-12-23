@@ -1,18 +1,61 @@
-const gallery = document.querySelector('.show');
-gallery.querySelectorAll('button').forEach(button => {
-  button.addEventListener('click', () => {
-    const isFront = gallery.dataset.view === '0';
-    gallery.dataset.view = isFront ? '1' : '0';
-    gallery.querySelector('span').textContent = isFront ? '02 / 02' : '01 / 02';
-  });
-});
+'use strict';
 
-const calculator = document.querySelector('.fields');
-const dimensions = [...calculator.querySelectorAll('input')];
-calculator.addEventListener('input', () => {
-  // One metre of joint with a 1 mm² cross-section takes 1 ml.
-  const volume = dimensions.reduce((total, field) => total * field.valueAsNumber, 1);
-  calculator.querySelector('output').value =
-    dimensions.every(field => field.validity.valid && field.value)
-      ? Math.ceil(volume / 310) : '—';
+const get = id => document.getElementById(id);
+const lang = document.documentElement.lang;
+const number = new Intl.NumberFormat(lang);
+const data = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);
+const product = data['@graph'].find(item => item['@type'] === 'Product');
+const offer = product.offers[0];
+const pack = offer.eligibleQuantity.value;
+const price = offer.priceSpecification.price;
+const qty = get('qty');
+
+function updateOrder() {
+  get('minus').disabled = qty.valueAsNumber <= pack;
+  get('plus').disabled = qty.valueAsNumber >= Number(qty.max);
+  get('sum').value = qty.validity.valid ? number.format(qty.valueAsNumber * price) + ' ₽' : '—';
+}
+
+get('minus').onclick = () => { qty.stepDown(); updateOrder(); };
+get('plus').onclick = () => { qty.stepUp(); updateOrder(); };
+qty.oninput = updateOrder;
+updateOrder();
+
+const dimensions = ['length', 'width', 'depth'].map(get);
+function calculate() {
+  const values = dimensions.map(field => field.valueAsNumber);
+  const volume = values.reduce((a, b) => a * b);
+  const valid = values.every(v => v > 0) && Number.isFinite(volume) && volume > 0;
+  const packs = Math.ceil(Number((volume / (310 * pack)).toPrecision(14)));
+  const count = packs * pack;
+  const transfer = get('use-calc');
+  transfer.disabled = !valid || count > Number(qty.max);
+  transfer.dataset.quantity = transfer.disabled ? '' : String(count);
+  transfer.textContent = transfer.disabled
+    ? (lang === 'ru' ? 'Проверьте размеры шва' : 'Check joint dimensions')
+    : (lang === 'ru' ? 'Перенести в заказ ' + number.format(count) + ' шт. ↑' : 'Use ' + number.format(count) + ' cartridges ↑');
+  get('packs').value = valid ? number.format(packs * pack) : '—';
+  get('volume').textContent = valid ? number.format(volume) + (lang === 'ru' ? ' мл' : ' ml') : '—';
+}
+dimensions.forEach(input => input.oninput = calculate);
+calculate();
+
+get('use-calc').onclick = event => {
+  qty.value = event.currentTarget.dataset.quantity;
+  updateOrder();
+  get('order').scrollIntoView({block: 'center'});
+  get('quote').focus({preventScroll: true});
+};
+
+const gallery = document.querySelector('.show');
+for (const button of gallery.querySelectorAll('button')) {
+  button.onclick = () => {
+    const next = 1 - Number(gallery.dataset.view);
+    gallery.dataset.view = next;
+    gallery.querySelector('span').textContent = next ? '02 / 02' : '01 / 02';
+  };
+}
+
+get('order').addEventListener('formdata', event => {
+  event.formData.set('request', crypto.randomUUID().replaceAll('-', ''));
 });

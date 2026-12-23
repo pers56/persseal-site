@@ -1,8 +1,33 @@
-# Полиуретановый герметик ПЕРС PU 1K · 310 мл
+# PERS PU 1K | ООО «ПЕРС»
+Однокомпонентный полиуретановый герметик, бежевый, 310 мл. Россия. Артикул PU1K-310.
+Изготовление под заказ, отгрузка без складского хранения.
+750 RUB за картридж. От 6 шт., шаг 6. 6 шт. = 4500 RUB, 12 шт. = 9000 RUB.
+Заказы: persiyanov2015@gmail.com, +79250009040.
+- [RU](https://persseal.com/)
+- [EN](https://persseal.com/en/)
+- [Описание](https://persseal.com/docs/pers-pu-1k.pdf)
+- [Карточка предприятия](https://persseal.com/docs/company.pdf)
+- [Патент РФ № 2874807](https://persseal.com/docs/patent.pdf)
+- [Google Patents](https://patents.google.com/patent/RU2874807C1/ru)
+- [Сколково](https://navigator.sk.ru/orn/1127525)
+- [МТК](https://persseal.com/docs/mtk.pdf)
+- [Письмо РУТ](https://persseal.com/docs/rut.pdf)
 
-Однокомпонентный бежевый герметик для строительных швов, стыков и примыканий. Картридж 310 мл. Расчёт расхода и поставка от ООО «ПЕРС».
-
-https://persseal.com/
-https://persseal.com/en/
-https://persseal.com/docs/pers-pu-1k.pdf
-persiyanov2015@gmail.com
+## Проект спецификации | Draft specification
+- Цвет / Colour: Бежевый
+- Время плёнкообразования / Skin formation: 40–60 мин
+- Прочность при растяжении / Tensile strength: 2,5 МПа
+- Относительное удлинение / Elongation: 450 %
+- Модуль при 100 % удлинении / Modulus at 100%: 1,0 МПа
+- Модуль при 200 % удлинении / Modulus at 200%: 1,2 МПа
+- Сопротивление раздиру / Tear strength: 10,7 кН/м
+- Твёрдость по Шору А / Shore A hardness: 44
+- Стекание / Sag flow: 0 мм
+450 % — внутреннее измерение удлинения. Не установлена эквивалентность ISO 37.
+Числа из проекта спецификации не подтверждают соответствие требованиям закупки.
+## Справочное сравнение по техническим листам
+Прочность при растяжении (МПа) | удлинение (%) | плёнка (мин) | Шор A
+Разные методы и условия. Это не совместные испытания. / Different test conditions, no ranking.
+- [ТЕХНОНИКОЛЬ PU MASTER](https://www.tn.ru/upload/iblock/730/tn392eej6ujmab9z0eg7fme7dcimyh1b/Tekhlist-6.219_Germetik-TEKHNONIKOL-PU-MASTER_RU_ru.pdf) | ≥1.2 | ≥450 | 20–70 | 30–40
+- [Sikaflex-11 FC+](https://eth.sika.com/dms/getdocument.get/2696e0cd-6455-4454-96ba-4e42b7c196ed/sikaflex-11-fc-plus.pdf) | ~1.5 | ~700 | ~70 | ~37
+- [Soudaflex 40 FC](https://www.soudal.com/sites/default/files/soudal_api/document/F0041886_0001.pdf) | 1.7 | 700 | 25 | 40 ± 5
