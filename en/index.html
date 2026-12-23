@@ -3,13 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
   <title>PERS PU 1K polyurethane sealant, 310 ml</title>
   <meta name="description" content="Beige one-component sealant made to order in Russia. RUB 750 per cartridge, sold in packs of six.">
   <link rel="canonical" href="https://persseal.com/en/">
   <link rel="alternate" hreflang="ru" href="https://persseal.com/">
   <link rel="alternate" hreflang="en" href="https://persseal.com/en/">
   <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/invoice.js"></script>
   <script defer src="../assets/site.js"></script>
   <script type="application/ld+json">
 {
@@ -32,7 +34,7 @@
       "@id": "https://persseal.com/#product",
       "name": "PERS PU 1K",
       "sku": "PU1K-310",
-      "description": "Beige one-component sealant made to order in Russia. RUB 750 per cartridge, sold in packs of six.",
+      "description": "We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.",
       "color": "Beige",
       "image": "https://persseal.com/assets/front.jpg",
       "manufacturer": {
@@ -261,8 +263,8 @@
     <h1 aria-label="PERS PU 1K polyurethane sealant, 310 ml">PU <em>1K</em></h1>
     <h2>Polyurethane sealant</h2>
     <div class="facts"><i></i>Beige · 310 ml · One component</div>
-    <p class="promise">We ship the freshest sealant in Russia straight from production, without warehouse storage. Reactivity is at its peak.</p>
-    <form id="order" action="../quote.pdf" target="_blank" rel="noopener">
+    <p class="promise">We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.</p>
+    <form id="order">
       <div class="prices">RUB 750 each · 6 for 4,500 · 12 for 9,000</div>
       <div class="total">
         <div class="counter">
@@ -272,7 +274,8 @@
         </div>
         pcs <output id="sum" for="qty">4 500 ₽</output>
       </div>
-      <button class="btn" id="quote">Get invoice in Russian <b>PDF ↗</b></button>
+      <button class="btn" type="submit" id="quote" disabled>Get invoice in Russian <b>PDF ↓</b></button>
+      <div id="quote-status" role="status" hidden></div>
       <p class="payment-note">You can pay the invoice immediately. The buyer pays for shipping.</p>
     </form>
   </div>
@@ -297,8 +300,7 @@
   <div>
     <small>01 / PERS PU 1K</small>
     <h2>Specifications</h2>
-    <table>
-      <caption>Draft specification</caption>
+    <table aria-label="Specifications">
       <tbody>
         <tr><th scope="row">Colour</th><td>Beige</td></tr>
         <tr><th scope="row">Skin formation</th><td>40–60 min</td></tr>
@@ -351,7 +353,7 @@
     <h2>Registration, labelling and patent</h2>
     <div class="marks">
       <a href="https://navigator.sk.ru/orn/1127525" target="_blank" rel="noopener"><img src="../assets/marks/sk.svg" alt=""><span>Сколково ↗</span></a>
-      <a href="../docs/mtk.pdf" target="_blank" rel="noopener"><b>МТК</b><span>Tech register ↗</span></a>
+      <a href="../docs/mtk.pdf" target="_blank" rel="noopener"><img src="../assets/marks/mtk.svg" alt=""><span>Tech register ↗</span></a>
       <a href="https://честныйзнак.рф/" target="_blank" rel="noopener"><img src="../assets/marks/mark.svg" alt=""><span>Честный ЗНАК ↗</span></a>
       <a href="../docs/patent.pdf" target="_blank" rel="noopener"><img src="../assets/marks/patent.png" alt=""><span>RU patent ↗</span></a>
   </div>

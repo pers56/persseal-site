@@ -87,7 +87,6 @@ button:disabled{opacity:.42;cursor:default}
 
 .strip a{font-size:16px}
 .strip b{border:1px solid #777;border-radius:4px;padding:4px;font-size:11px}
-caption{text-align:left;color:var(--sand);font-size:14px;padding:5px 0}
 td{white-space:nowrap;padding-left:8px}
 #contact .actions{font-size:clamp(16px,1.65vw,26px)}
 .ids{max-width:none;font-size:14px;margin-top:30px}
@@ -123,7 +122,6 @@ nav{display:flex;order:4;justify-content:space-between;width:100%;font-size:12px
 .marks a{display:grid;justify-items:center;align-items:center;grid-template-rows:75px auto;gap:12px;padding:20px 6px;border-radius:6px;color:#242321;background:#f6f5f0;font-size:14px}
 .marks a:hover{background:#dfc5a1}
 .marks img{width:80%;max-width:145px;height:68px;object-fit:contain}
-.marks b{font-size:36px;letter-spacing:-.06em}
 .intro .promise{font-size:clamp(17px,1.35vw,22px);color:#f4dfc6}
 #volume{overflow-wrap:anywhere}
 .fields>*{min-width:0}
@@ -160,3 +158,5 @@ nav{display:flex;order:4;justify-content:space-between;width:100%;font-size:12px
 #order .payment-note{font-size:13px;line-height:1.45;margin:10px 0 0;max-width:none}
 #use-calc{width:auto;height:auto;background:none;border:0;border-bottom:1px solid #68655e;border-radius:0;font-size:16px}
 #use-calc:disabled{cursor:default}
+
+#quote-status{font-size:14px;color:var(--sand);margin-top:12px}

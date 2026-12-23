@@ -56,6 +56,39 @@ for (const button of gallery.querySelectorAll('button')) {
   };
 }
 
-get('order').addEventListener('formdata', event => {
-  event.formData.set('request', crypto.randomUUID().replaceAll('-', ''));
+const quoteButton = get('quote');
+const statusBox = get('quote-status');
+function quoteStatus(message = '') {
+  statusBox.hidden = !message;
+  statusBox.textContent = message;
+}
+get('order').addEventListener('submit', async event => {
+  event.preventDefault();
+  if (quoteButton.disabled || !qty.reportValidity()) return;
+  const count = qty.valueAsNumber;
+  quoteButton.disabled = true;
+  quoteStatus(lang === 'ru' ? 'Готовим PDF…' : 'Preparing PDF…');
+  try {
+    const { bytes, number } = await window.persInvoice.create(count, offer, product.sku);
+    const url = URL.createObjectURL(new Blob([bytes], {type: 'application/pdf'}));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'PERS-' + number + '.pdf';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    quoteStatus();
+  } catch (error) {
+    console.error(error);
+    quoteStatus(lang === 'ru' ? 'Не удалось создать PDF. Повторите попытку или напишите нам.' : 'PDF creation failed. Please retry or email us.');
+  } finally {
+    quoteButton.disabled = false;
+  }
 });
+quoteButton.disabled = false;
+if (window.persInvoice) {
+  const preload = () => window.persInvoice.prepare().catch(() => {});
+  if (window.requestIdleCallback) window.requestIdleCallback(preload, {timeout: 2000});
+  else setTimeout(preload, 500);
+}

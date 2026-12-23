@@ -3,13 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
   <title>Полиуретановый герметик ПЕРС PU 1K, 310 мл</title>
   <meta name="description" content="Бежевый однокомпонентный герметик. Отгрузка с производства. 750 ₽ за картридж, от 6 штук.">
   <link rel="canonical" href="https://persseal.com/">
   <link rel="alternate" hreflang="ru" href="https://persseal.com/">
   <link rel="alternate" hreflang="en" href="https://persseal.com/en/">
   <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/invoice.js"></script>
   <script defer src="assets/site.js"></script>
   <script type="application/ld+json">
 {
@@ -32,7 +34,7 @@
       "@id": "https://persseal.com/#product",
       "name": "PERS PU 1K",
       "sku": "PU1K-310",
-      "description": "Бежевый однокомпонентный герметик. Отгрузка с производства. 750 ₽ за картридж, от 6 штук.",
+      "description": "Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме",
       "color": "Бежевый",
       "image": "https://persseal.com/assets/front.jpg",
       "manufacturer": {
@@ -262,7 +264,7 @@
     <h2>Полиуретановый герметик</h2>
     <div class="facts"><i></i>Бежевый · 310 мл · Однокомпонентный</div>
     <p class="promise">Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме</p>
-    <form id="order" action="quote.pdf" target="_blank" rel="noopener">
+    <form id="order">
       <div class="prices">750 ₽ за штуку · 6 шт. — 4 500 ₽ · 12 шт. — 9 000 ₽</div>
       <div class="total">
         <div class="counter">
@@ -272,7 +274,8 @@
         </div>
         шт. <output id="sum" for="qty">4 500 ₽</output>
       </div>
-      <button class="btn" id="quote">Получить КП-счёт <b>PDF ↗</b></button>
+      <button class="btn" type="submit" id="quote" disabled>Получить КП-счёт <b>PDF ↓</b></button>
+      <div id="quote-status" role="status" hidden></div>
       <p class="payment-note">Счёт можно оплатить сразу. Доставку оплачивает покупатель.</p>
     </form>
   </div>
@@ -297,8 +300,7 @@
   <div>
     <small>01 / PERS PU 1K</small>
     <h2>Характеристики</h2>
-    <table>
-      <caption>Проект спецификации</caption>
+    <table aria-label="Характеристики">
       <tbody>
         <tr><th scope="row">Цвет</th><td>Бежевый</td></tr>
         <tr><th scope="row">Время плёнкообразования</th><td>40–60 мин</td></tr>
@@ -351,7 +353,7 @@
     <h2>Статус, маркировка и патент</h2>
     <div class="marks">
       <a href="https://navigator.sk.ru/orn/1127525" target="_blank" rel="noopener"><img src="assets/marks/sk.svg" alt=""><span>Сколково ↗</span></a>
-      <a href="docs/mtk.pdf" target="_blank" rel="noopener"><b>МТК</b><span>Реестр МТК ↗</span></a>
+      <a href="docs/mtk.pdf" target="_blank" rel="noopener"><img src="assets/marks/mtk.svg" alt=""><span>Реестр МТК ↗</span></a>
       <a href="https://честныйзнак.рф/" target="_blank" rel="noopener"><img src="assets/marks/mark.svg" alt=""><span>Честный ЗНАК ↗</span></a>
       <a href="docs/patent.pdf" target="_blank" rel="noopener"><img src="assets/marks/patent.png" alt=""><span>Патент РФ ↗</span></a>
   </div>

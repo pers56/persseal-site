@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 64" role="img" aria-labelledby="name">
+  <title id="name">Малые технологические компании</title>
+  <g fill="#183a64">
+    <path d="M5 53V11h11l13 20 13-20h11v42H41V31L29 48 17 31v22z"/>
+    <path d="M60 11h43v11H87v31H75V22H60z"/>
+    <path d="M110 11h12v17h5l15-17h15l-19 21 20 21h-16l-15-16h-5v16h-12z"/>
+  </g>
+  <path fill="#56aa62" d="M152 4h16v16h-6v-6l-12 12-4-4 12-12h-6z"/>
+</svg>
