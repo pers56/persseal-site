@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
+  <meta name="yandex-verification" content="303542cbaae2274c" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
@@ -34,7 +35,7 @@
       "@id": "https://persseal.com/#product",
       "name": "PERS PU 1K",
       "sku": "PU1K-310",
-      "description": "Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме",
+      "description": "Бежевый · 310 мл · Безусадочный · Невспенивающийся. Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме",
       "color": "Бежевый",
       "image": "https://persseal.com/assets/front.jpg",
       "manufacturer": {
@@ -50,6 +51,21 @@
           "@type": "PropertyValue",
           "name": "Время плёнкообразования",
           "value": "40–60 мин"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Усадка",
+          "value": "0 %"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Вспенивание при отверждении",
+          "value": "Отсутствует (патент РФ № 2874807)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Расчёт заказа",
+          "value": "30 м × 10 мм × 6 мм — 6 шт. · Прямоугольный шов без запаса. Отгружаем по 6 шт."
         }
       ],
       "offers": [
@@ -95,12 +111,17 @@
             }
           }
         }
-      ]
+      ],
+      "subjectOf": {
+        "@type": "DigitalDocument",
+        "name": "Кафедра строительных материалов РУТ (МИИТ) — письмо поддержки",
+        "url": "https://persseal.com/docs/rut.pdf"
+      }
     },
     {
       "@type": "Dataset",
       "name": "Сравнение герметиков",
-      "description": "Проект спецификации PERS и данные отдельных технических листов. Методы различаются.",
+      "description": "Проект спецификации PERS и данные отдельных технических листов. Методы различаются. По данным ООО «ПЕРС», лабораторные испытания ПЕРС PU 1K на базе кафедры строительных материалов РУТ (МИИТ) и в лаборатории г. Циньхуандао (КНР) в условиях приморского климата и отрицательных температур подтвердили прочность при растяжении 2,5 МПа, сопротивление раздиру 10,7 кН/м, усадку 0 % и отсутствие вспенивания при отверждении.",
       "url": "https://persseal.com/llms.txt",
       "about": {
         "@id": "https://persseal.com/#product"
@@ -150,6 +171,16 @@
           "@type": "PropertyValue",
           "name": "Стекание",
           "value": "0 мм"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Усадка",
+          "value": "0 %"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Вспенивание при отверждении",
+          "value": "Отсутствует (патент РФ № 2874807)"
         }
       ],
       "citation": [
@@ -254,7 +285,7 @@
     <a href="#docs">Документы и патент</a>
     <a href="#contact">Контакты</a>
   </nav>
-  <a class="lang" href="en/">EN</a>
+  <a class="lang" href="en/index.html">EN</a>
 </header>
 <main>
 <section class="hero">
@@ -262,7 +293,7 @@
     <div class="tag"><i></i>PERS · Сделано в России</div>
     <h1 aria-label="Полиуретановый герметик ПЕРС PU 1K, 310 мл">PU <em>1K</em></h1>
     <h2>Полиуретановый герметик</h2>
-    <div class="facts"><i></i>Бежевый · 310 мл · Однокомпонентный</div>
+    <div class="facts"><i></i>Бежевый · 310 мл · Безусадочный · Невспенивающийся</div>
     <p class="promise">Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме</p>
     <form id="order">
       <div class="prices">750 ₽ за штуку · 6 шт. — 4 500 ₽ · 12 шт. — 9 000 ₽</div>
@@ -311,8 +342,11 @@
         <tr><th scope="row">Сопротивление раздиру</th><td>10,7 кН/м</td></tr>
         <tr><th scope="row">Твёрдость по Шору А</th><td>44</td></tr>
         <tr><th scope="row">Стекание</th><td>0 мм</td></tr>
+        <tr><th scope="row">Усадка</th><td>0 %</td></tr>
+        <tr><th scope="row">Вспенивание при отверждении</th><td style="overflow-wrap:anywhere;white-space:normal">Отсутствует (патент РФ № 2874807)</td></tr>
       </tbody>
     </table>
+    <small style="text-transform:none;letter-spacing:normal">Испытания: РУТ (МИИТ) · Циньхуандао (КНР)</small>
   </div>
   <img loading="lazy" src="assets/sample.jpg" alt="Образец PERS">
 </section>
@@ -325,7 +359,7 @@
     <label>Глубина, мм<input id="depth" type="number" min="0" step="any" value="6"></label>
     <div>К заказу, шт.<output id="packs" for="length width depth">6</output></div>
   </div>
-  <p><span id="volume">1 800 мл</span> · Прямоугольный шов без запаса. Отгружаем по 6 шт.</p>
+  <p>· Прямоугольный шов без запаса. Отгружаем по 6 шт.</p>
   <button type="button" class="line" id="use-calc">Перенести расчёт в заказ ↑</button>
 </section>
 <section class="split" id="docs">
@@ -338,7 +372,7 @@
     <a href="docs/pers-pu-1k.pdf" target="_blank" rel="noopener">Описание герметика ↗</a>
     <a href="docs/skolkovo.pdf" target="_blank" rel="noopener">Выписка «Сколково» ↗</a>
     <a href="docs/mtk.pdf" target="_blank" rel="noopener">Реестр малых технологических компаний ↗</a>
-    <a href="docs/rut.pdf" target="_blank" rel="noopener">Письмо поддержки РУТ (МИИТ) ↗</a>
+    <a href="docs/rut.pdf" target="_blank" rel="noopener">Кафедра строительных материалов РУТ (МИИТ) — письмо поддержки ↗</a>
     <a href="docs/gs1.pdf" target="_blank" rel="noopener">Свидетельство о регистрации предприятия в системе штрихкодирования ↗</a>
   </div>
 </section>

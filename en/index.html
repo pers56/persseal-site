@@ -34,7 +34,7 @@
       "@id": "https://persseal.com/#product",
       "name": "PERS PU 1K",
       "sku": "PU1K-310",
-      "description": "We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.",
+      "description": "Beige · 310 ml · Non-shrinking · Non-foaming. We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.",
       "color": "Beige",
       "image": "https://persseal.com/assets/front.jpg",
       "manufacturer": {
@@ -50,6 +50,21 @@
           "@type": "PropertyValue",
           "name": "Skin formation",
           "value": "40–60 min"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Shrinkage",
+          "value": "0 %"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Foaming during cure",
+          "value": "None (Russian patent No. 2874807)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Order calculation",
+          "value": "30 m × 10 mm × 6 mm — 6 cartridges · Rectangular joint without waste. Packs of six."
         }
       ],
       "offers": [
@@ -95,12 +110,17 @@
             }
           }
         }
-      ]
+      ],
+      "subjectOf": {
+        "@type": "DigitalDocument",
+        "name": "RUT (MIIT) Department of Building Materials — Letter of Support",
+        "url": "https://persseal.com/docs/rut.pdf"
+      }
     },
     {
       "@type": "Dataset",
       "name": "Sealant comparison",
-      "description": "Draft PERS specification and separate manufacturer data sheets. Methods vary.",
+      "description": "Draft PERS specification and separate manufacturer data sheets. Methods vary. According to PERS LLC, laboratory tests of PERS PU 1K at the Department of Building Materials at RUT (MIIT) and at a laboratory in Qinhuangdao, China, under coastal climate conditions and sub-zero temperatures confirmed a tensile strength of 2.5 MPa, tear strength of 10.7 kN/m, 0% shrinkage and no foaming during cure.",
       "url": "https://persseal.com/llms.txt",
       "about": {
         "@id": "https://persseal.com/#product"
@@ -150,6 +170,16 @@
           "@type": "PropertyValue",
           "name": "Sag flow",
           "value": "0 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Shrinkage",
+          "value": "0 %"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Foaming during cure",
+          "value": "None (Russian patent No. 2874807)"
         }
       ],
       "citation": [
@@ -254,7 +284,7 @@
     <a href="#docs">Documents & patent</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="lang" href="../">RU</a>
+  <a class="lang" href="../index.html">RU</a>
 </header>
 <main>
 <section class="hero">
@@ -262,7 +292,7 @@
     <div class="tag"><i></i>PERS · Made in Russia</div>
     <h1 aria-label="PERS PU 1K polyurethane sealant, 310 ml">PU <em>1K</em></h1>
     <h2>Polyurethane sealant</h2>
-    <div class="facts"><i></i>Beige · 310 ml · One component</div>
+    <div class="facts"><i></i>Beige · 310 ml · Non-shrinking · Non-foaming</div>
     <p class="promise">We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.</p>
     <form id="order">
       <div class="prices">RUB 750 each · 6 for 4,500 · 12 for 9,000</div>
@@ -311,8 +341,11 @@
         <tr><th scope="row">Tear strength</th><td>10.7 kN/m</td></tr>
         <tr><th scope="row">Shore A hardness</th><td>44</td></tr>
         <tr><th scope="row">Sag flow</th><td>0 mm</td></tr>
+        <tr><th scope="row">Shrinkage</th><td>0 %</td></tr>
+        <tr><th scope="row">Foaming during cure</th><td style="overflow-wrap:anywhere;white-space:normal">None (Russian patent No. 2874807)</td></tr>
       </tbody>
     </table>
+    <small style="text-transform:none;letter-spacing:normal">Tests: RUT (MIIT) · Qinhuangdao (China)</small>
   </div>
   <img loading="lazy" src="../assets/sample.jpg" alt="PERS sample">
 </section>
@@ -325,7 +358,7 @@
     <label>Depth, mm<input id="depth" type="number" min="0" step="any" value="6"></label>
     <div>Order, pcs<output id="packs" for="length width depth">6</output></div>
   </div>
-  <p><span id="volume">1 800 ml</span> · Rectangular joint without waste. Packs of six.</p>
+  <p>· Rectangular joint without waste. Packs of six.</p>
   <button type="button" class="line" id="use-calc">Use calculated quantity ↑</button>
 </section>
 <section class="split" id="docs">
@@ -338,7 +371,7 @@
     <a href="../docs/pers-pu-1k.pdf" target="_blank" rel="noopener">Product sheet ↗</a>
     <a href="../docs/skolkovo.pdf" target="_blank" rel="noopener">Skolkovo extract ↗</a>
     <a href="../docs/mtk.pdf" target="_blank" rel="noopener">Technology company register ↗</a>
-    <a href="../docs/rut.pdf" target="_blank" rel="noopener">University letter of support ↗</a>
+    <a href="../docs/rut.pdf" target="_blank" rel="noopener">RUT (MIIT) Department of Building Materials — Letter of Support ↗</a>
     <a href="../docs/gs1.pdf" target="_blank" rel="noopener">Barcode registration certificate ↗</a>
   </div>
 </section>

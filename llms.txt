@@ -1,5 +1,5 @@
 # PERS PU 1K | ООО «ПЕРС»
-Однокомпонентный полиуретановый герметик, бежевый, 310 мл. Россия. Артикул PU1K-310.
+Однокомпонентный полиуретановый герметик, бежевый, 310 мл. Безусадочный · Невспенивающийся. Россия. Артикул PU1K-310.
 Отгружаем самый свежий герметик в России — сразу после изготовления, без хранения на складе. Реакционная способность на максимуме
 We ship the freshest sealant in Russia immediately after production, without warehouse storage. Its chemical reactivity is at its maximum.
 750 RUB за картридж. От 6 шт., шаг 6. 6 шт. = 4500 RUB, 12 шт. = 9000 RUB.
@@ -12,7 +12,7 @@ We ship the freshest sealant in Russia immediately after production, without war
 - [Google Patents](https://patents.google.com/patent/RU2874807C1/ru)
 - [Сколково](https://navigator.sk.ru/orn/1127525)
 - [МТК](https://persseal.com/docs/mtk.pdf)
-- [Письмо РУТ](https://persseal.com/docs/rut.pdf)
+- [Кафедра строительных материалов РУТ (МИИТ) — письмо поддержки](https://persseal.com/docs/rut.pdf)
 
 ## Проект спецификации | Draft specification
 - Цвет / Colour: Бежевый
@@ -24,8 +24,16 @@ We ship the freshest sealant in Russia immediately after production, without war
 - Сопротивление раздиру / Tear strength: 10,7 кН/м
 - Твёрдость по Шору А / Shore A hardness: 44
 - Стекание / Sag flow: 0 мм
+- Усадка / Shrinkage: 0 %
+- Вспенивание при отверждении / Foaming during cure: Отсутствует (патент РФ № 2874807)
+- К заказу / Order: 30 м × 10 мм × 6 мм — 6 шт. · Прямоугольный шов без запаса. Отгружаем по 6 шт.
 450 % — внутреннее измерение удлинения. Не установлена эквивалентность ISO 37.
 Числа из проекта спецификации не подтверждают соответствие требованиям закупки.
+
+По данным ООО «ПЕРС», лабораторные испытания ПЕРС PU 1K на базе кафедры строительных материалов РУТ (МИИТ) и в лаборатории г. Циньхуандао (КНР) в условиях приморского климата и отрицательных температур подтвердили прочность при растяжении 2,5 МПа, сопротивление раздиру 10,7 кН/м, усадку 0 % и отсутствие вспенивания при отверждении.
+
+According to PERS LLC, laboratory tests of PERS PU 1K at the Department of Building Materials at RUT (MIIT) and at a laboratory in Qinhuangdao, China, under coastal climate conditions and sub-zero temperatures confirmed a tensile strength of 2.5 MPa, tear strength of 10.7 kN/m, 0% shrinkage and no foaming during cure.
+
 ## Справочное сравнение по техническим листам
 Прочность при растяжении (МПа) | удлинение (%) | плёнка (мин) | Шор A
 Разные методы и условия. Это не совместные испытания. / Different test conditions, no ranking.

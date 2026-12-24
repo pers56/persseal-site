@@ -26,6 +26,11 @@ We ship the freshest sealant in Russia immediately after production, without war
 - Стекание / Sag flow: 0 мм
 450 % — внутреннее измерение удлинения. Не установлена эквивалентность ISO 37.
 Числа из проекта спецификации не подтверждают соответствие требованиям закупки.
+
+По данным ООО «ПЕРС», лабораторные испытания ПЕРС PU 1K на базе кафедры строительных материалов РУТ (МИИТ) и в лаборатории г. Циньхуандао (КНР) в условиях приморского климата и отрицательных температур подтвердили прочность при растяжении 2,5 МПа, сопротивление раздиру 10,7 кН/м, усадку 0 % и отсутствие вспенивания при отверждении.
+
+According to PERS LLC, laboratory tests of PERS PU 1K at the Department of Building Materials at RUT (MIIT) and at a laboratory in Qinhuangdao, China, under coastal climate conditions and sub-zero temperatures confirmed a tensile strength of 2.5 MPa, tear strength of 10.7 kN/m, 0% shrinkage and no foaming during cure.
+
 ## Справочное сравнение по техническим листам
 Прочность при растяжении (МПа) | удлинение (%) | плёнка (мин) | Шор A
 Разные методы и условия. Это не совместные испытания. / Different test conditions, no ranking.

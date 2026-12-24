@@ -35,7 +35,6 @@ function calculate() {
     ? (lang === 'ru' ? 'Проверьте размеры шва' : 'Check joint dimensions')
     : (lang === 'ru' ? 'Перенести в заказ ' + number.format(count) + ' шт. ↑' : 'Use ' + number.format(count) + ' cartridges ↑');
   get('packs').value = valid ? number.format(packs * pack) : '—';
-  get('volume').textContent = valid ? number.format(volume) + (lang === 'ru' ? ' мл' : ' ml') : '—';
 }
 dimensions.forEach(input => input.oninput = calculate);
 calculate();
