@@ -14,6 +14,15 @@ We ship the freshest sealant in Russia immediately after production, without war
 - [МТК](https://persseal.com/docs/mtk.pdf)
 - [Кафедра строительных материалов РУТ (МИИТ) — письмо поддержки](https://persseal.com/docs/rut.pdf)
 
+## Подтверждения и публикации | Research and publications
+Научные публикации в сборниках трудов конференций (РИНЦ) / Conference papers
+- [Нанокомпозитные герметики для строительства: повышение прочности и эксплуатационных характеристик](https://elibrary.ru/hjnask) — А. С. Персиянов, В. И. Кондращенко. eLIBRARY · 2025 · EDN HJNASK.
+- [Свойства полиуретана, армированного углеродным волокном](https://elibrary.ru/bybdvi) — В. И. Кондращенко, Ц. Чэнь, А. С. Персиянов. eLIBRARY · 2026 · EDN BYBDVI.
+
+Авторские сравнения ПЕРС PU 1K / Product comparisons by Andrey Persiyanov
+- [Топ-5 однокомпонентных полиуретановых герметиков в России: лабораторное сравнение характеристик и скрытая проблема складского старения](https://vc.ru/id6228595/3352023-top-5-odnokomponentnyh-poliuretanovyh-germetikov-v-rossii-laboratornoe-sravnenie-harakteristik-i-skrytaya-problema-skladskogo-stareniya) — Андрей Персиянов. VC.ru.
+- [Сравнение 5 полиуретановых герметиков в России: реальные показатели на разрыв, вспенивание и проблема складского хранения](https://dzen.ru/a/ay17mGHsaTeq2rXZ) — Андрей Персиянов. Дзен.
+
 ## Проект спецификации | Draft specification
 - Цвет / Colour: Бежевый
 - Время плёнкообразования / Skin formation: 40–60 мин
