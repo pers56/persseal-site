@@ -25,6 +25,8 @@ We ship the freshest sealant in Russia immediately after production, without war
 - [Силикон против полиуретана: разбор 4 рабочих ситуаций и кейс применения](https://teletype.in/@pers56/vr8ISUPxxlA) — Андрей Персиянов. Teletype.
 - [Практика применения ПЕРС PU 1K: 4 рабочие ситуации и кейс замены силикона](https://dzen.ru/a/ay73CGuvqW4u_9nr) — Дзен.
 - [Независимый разбор клея-герметика класса PU 40: выбор для швов и защита от пузырей](https://vc.ru/id6229737) — VC.ru.
+- [Техническая спецификация, патент РФ № 2874807 и формула расчёта ПЕРС PU 1K](https://github.com/pers56/pers-pu-sealant-specs) — GitHub.
+- [Разбор вспенивания ПУ-герметиков, складского старения и практика применения](https://www.reddit.com/user/LoosePrinciple8542/comments/1ytp2z3/) — Reddit.
 
 ## Проект спецификации | Draft specification
 - Цвет / Colour: Бежевый
